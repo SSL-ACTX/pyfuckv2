@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyfuck-obfuscator"
+version = "1.0.0"
+authors = [
+  { name="Seuriin", email="seuriin@gmail.com" },
+]
+description = "A Python code obfuscator using a limited esoteric character set."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Obfuscators",
+    "Environment :: Console",
+]
+
+[project.optional-dependencies]
+progress = ["tqdm"]
+
+[project.urls]
+"Homepage" = "https://github.com/SSL-ACTX/pyfuck"
+
+[project.scripts]
+pyfuck = "pyfuck.__main__:main"
+
+[tool.setuptools]
+packages = ["pyfuck"]
