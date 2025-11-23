@@ -1,7 +1,7 @@
 <br>
 <p align="center">
   <a href="https://github.com/SSL-ACTX/pyfuckv2">
-    <img src="https://raw.githubusercontent.com/SSL-ACTX/pyfuckv2/main/.github/logo.png" alt="PyfuckV2 Logo" width="150">
+    <img src="https://wsrv.nl/?url=https://cdn.jsdelivr.net/gh/SSL-ACTX/cdn_purposes@331d76ba1456983c4b39aade0df28867fdebefb6/cropped_circle_image.png&q=70&output=webp&maxage=30d" alt="PyfuckV2 Logo" width="150">
   </a>
 
   <h1 align="center">PyfuckV2</h1>
@@ -176,7 +176,7 @@ $ pyfuck -v '42'
 This project was developed by **SSL-ACTX** and stands on the shoulders of giants in the esoteric programming world.
 
 -   **[JSFuck](https://github.com/aemkei/jsfuck):** The original and most famous implementation of this concept in JavaScript, which demonstrated that any JS code could be written with only six characters: `[]()!+`.
--   **[PyFuck](https://github.com/wanqizhu/pyfuck):** An earlier Python implementation (Python 2) that served as a direct inspiration for this more feature-rich and robust version.
+-   **[PyFuck](https://github.com/wanqizhu/pyfuck):** An earlier Python implementation that served as a direct inspiration for this more feature-rich and robust version.
 
 PyfuckV2 aims to modernize the concept with a clean codebase, a powerful CLI, and a more detailed explanation of its inner workings.
 
