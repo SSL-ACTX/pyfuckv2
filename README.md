@@ -7,7 +7,7 @@
   <h1 align="center">PyfuckV2</h1>
 
   <p align="center">
-    An esoteric Python obfuscator that transforms your code into a cryptic dialect using only <strong><code style="color: #FFD700;">[(+travels)]</code></strong>.
+    An esoteric Python transformer that transforms your code into a cryptic dialect using only <strong><code style="color: #FFD700;">[(+travels)]</code></strong>.
     <br />
     <br />
     <a href="#-whats-the-point">Why?</a>
